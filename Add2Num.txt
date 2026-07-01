@@ -1,0 +1,8 @@
+public class AddNum {
+    public static void main(String[] args) {
+        int fnum = 10;
+        int snum = 20;
+        int sum = fnum + snum; 
+        System.out.print("The sum is:" + sum);
+    }
+}
